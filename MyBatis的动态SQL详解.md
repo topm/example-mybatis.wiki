@@ -1,7 +1,3 @@
-描述：关于mybatis的各种语法示例。
-
-1. 2015-10-17(周六)，构建example-mybatis工程.
-
 MyBatis的动态SQL详解
 
 MyBatis的动态SQL是基于OGNL表达式的，它可以帮助我们方便的在SQL语句中实现某些逻辑。
